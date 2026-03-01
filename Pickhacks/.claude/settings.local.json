@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install matplotlib)",
+      "Bash(pip install pyserial)",
+      "Bash(pip show pyserial)"
+    ]
+  }
+}
